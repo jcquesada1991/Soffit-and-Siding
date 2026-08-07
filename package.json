@@ -1,0 +1,10 @@
+{
+  "name": "soffit-and-siding-site",
+  "private": true,
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/tailwind.css -o ./assets/css/site.css --minify && tailwindcss -c ./tailwind.projects.config.js -i ./src/tailwind.css -o ./assets/css/projects.css --minify"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.17"
+  }
+}

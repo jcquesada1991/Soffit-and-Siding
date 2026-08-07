@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: optional;
+  src: url('/assets/fonts/archivo-latin-variable.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: optional;
+  src: url('/assets/fonts/inter-latin-variable.woff2') format('woff2');
+}
+
+@layer base {
+  body {
+    font-family: 'Inter', Arial, sans-serif;
+    background-color: #0F1620;
+    color: #d1d5db;
+  }
+
+  h1, h2, h3, h4, h5, h6, .font-display {
+    font-family: 'Archivo', Arial, sans-serif;
+  }
+}
+
+@layer components {
+  .material-symbols-outlined { display: inline-flex; width: 1em; height: 1em; align-items: center; justify-content: center; vertical-align: middle; }
+  .material-symbols-outlined svg { width: 1em; height: 1em; }
+  .bg-glass {
+    background: rgb(15 22 32 / 88%);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid #1f2937;
+  }
+
+  .btn-primary {
+    background: #C8202B;
+    color: white;
+    transition: background-color .2s ease, box-shadow .2s ease;
+  }
+
+  .btn-primary:hover { background: #E43A44; box-shadow: 0 0 18px rgb(200 32 43 / 35%); }
+
+  #lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background: rgb(7 11 16 / 96%);
+  }
+
+  #lightbox.open { display: flex; }
+  #lightbox img { max-width: 92vw; max-height: 88vh; object-fit: contain; }
+
+  .lb-btn {
+    position: absolute;
+    top: 50%;
+    z-index: 1;
+    display: flex;
+    width: 48px;
+    height: 48px;
+    transform: translateY(-50%);
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #374151;
+    background: rgb(31 41 55 / 75%);
+    color: white;
+  }
+
+  .lb-btn:hover, .lb-btn:focus-visible { background: #C8202B; border-color: #C8202B; }
+}
