@@ -1,5 +1,8 @@
 RewriteEngine On
 
+# /projects/ (directory) -> /projects (served by projects.html)
+RewriteRule ^projects/$ /projects [L,R=301]
+
 # Redirect trailing slashes
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^(.*)/$ /$1 [L,R=301]

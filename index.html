@@ -151,7 +151,7 @@
                 <div class="hidden md:flex items-center space-x-8">
                     <a href="#benefits" class="text-sm font-bold uppercase tracking-widest text-gray-300 hover:text-primary transition-colors translatable" data-en="Why Us" data-es="Por Qué Nosotros">Why Us</a>
                     <a href="#resources" class="text-sm font-bold uppercase tracking-widest text-gray-300 hover:text-primary transition-colors translatable" data-en="NOA &amp; Installation" data-es="NOA e Instalación">NOA &amp; Installation</a>
-                    <a href="#gallery" class="text-sm font-bold uppercase tracking-widest text-gray-300 hover:text-primary transition-colors translatable" data-en="Projects" data-es="Proyectos">Projects</a>
+                    <a href="/projects" class="text-sm font-bold uppercase tracking-widest text-gray-300 hover:text-primary transition-colors translatable" data-en="Projects" data-es="Proyectos">Projects</a>
                     <a href="#locations" class="text-sm font-bold uppercase tracking-widest text-gray-300 hover:text-primary transition-colors translatable" data-en="Locations" data-es="Ubicaciones">Locations</a>
                     <a href="https://dealers.soffitandsidingmiami.com" target="_blank" rel="noopener" class="text-sm font-bold uppercase tracking-widest text-primary hover:text-white transition-colors translatable" data-en="Dealer Portal" data-es="Portal de Dealers">Dealer Portal</a>
 
@@ -183,7 +183,7 @@
             <div class="flex flex-col px-4 py-4">
                 <a href="#benefits" class="py-3.5 px-2 text-sm font-bold uppercase tracking-widest text-gray-200 hover:text-primary border-b border-gray-800/60 transition-colors translatable" data-en="Why Us" data-es="Por Qué Nosotros">Why Us</a>
                 <a href="#resources" class="py-3.5 px-2 text-sm font-bold uppercase tracking-widest text-gray-200 hover:text-primary border-b border-gray-800/60 transition-colors translatable" data-en="NOA &amp; Installation" data-es="NOA e Instalación">NOA &amp; Installation</a>
-                <a href="#gallery" class="py-3.5 px-2 text-sm font-bold uppercase tracking-widest text-gray-200 hover:text-primary border-b border-gray-800/60 transition-colors translatable" data-en="Projects" data-es="Proyectos">Projects</a>
+                <a href="/projects" class="py-3.5 px-2 text-sm font-bold uppercase tracking-widest text-gray-200 hover:text-primary border-b border-gray-800/60 transition-colors translatable" data-en="Projects" data-es="Proyectos">Projects</a>
                 <a href="#locations" class="py-3.5 px-2 text-sm font-bold uppercase tracking-widest text-gray-200 hover:text-primary border-b border-gray-800/60 transition-colors translatable" data-en="Locations" data-es="Ubicaciones">Locations</a>
                 <a href="https://dealers.soffitandsidingmiami.com" target="_blank" rel="noopener" class="py-3.5 px-2 text-sm font-bold uppercase tracking-widest text-primary hover:text-white transition-colors translatable" data-en="Dealer Portal" data-es="Portal de Dealers">Dealer Portal</a>
                 <a href="#quote" class="btn-primary text-center rounded-sm h-12 flex items-center justify-center text-sm font-bold uppercase tracking-widest mt-4 translatable" data-en="Get a Quote" data-es="Cotizar">Get a Quote</a>
@@ -459,53 +459,44 @@
                 <div class="h-px bg-primary w-12"></div>
                 <h2 class="text-sm font-bold uppercase tracking-widest text-primary translatable" data-en="Visual Proof" data-es="Portafolio">Visual Proof</h2>
             </div>
-            <h2 class="text-4xl lg:text-5xl font-display font-black leading-tight uppercase tracking-tighter text-white mb-12 translatable" data-en="Recent Transformations" data-es="Transformaciones">
-                Recent Transformations
-            </h2>
+            <div class="flex flex-wrap items-end justify-between gap-6 mb-12">
+                <h2 class="text-4xl lg:text-5xl font-display font-black leading-tight uppercase tracking-tighter text-white translatable" data-en="Featured Projects" data-es="Proyectos Destacados">
+                    Featured Projects
+                </h2>
+                <a href="/projects" class="inline-flex items-center gap-2 text-sm font-bold uppercase tracking-widest text-primary hover:text-primaryHover transition-colors translatable" data-en="View All Projects <span class='material-symbols-outlined text-lg'>arrow_forward</span>" data-es="Ver Todos los Proyectos <span class='material-symbols-outlined text-lg'>arrow_forward</span>">
+                    View All Projects <span class="material-symbols-outlined text-lg">arrow_forward</span>
+                </a>
+            </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                <!-- Gallery 1 -->
-                <div class="group relative aspect-[4/3] bg-dark-900 border border-gray-800 overflow-hidden rounded-sm">
-                    <img src="images/project_siding_new_2.jpg" alt="Metal Siding Project" class="object-cover w-full h-full opacity-70 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700">
-                    <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 to-transparent flex flex-col justify-end p-6 pointer-events-none transition-opacity duration-300 group-hover:opacity-100 opacity-90">
-                        <span class="bg-primary text-white text-[10px] font-bold uppercase px-3 py-1 mb-2 w-fit">Metal Siding</span>
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Featured: Metal Experts Group Facade -->
+                <a href="/projects/metal-experts-group-facade" class="group block bg-dark-900 border border-gray-800 hover:border-primary/60 transition-colors duration-300 rounded-sm overflow-hidden">
+                    <div class="relative overflow-hidden aspect-[4/3]">
+                        <img src="images/projects/metal-experts-group-facade/01-thumb.webp" alt="Metal Experts Group facade with wood-look and brick-look metal wall panels in Miami" loading="lazy" class="object-cover w-full h-full opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 to-transparent flex flex-col justify-end p-6">
+                            <div class="flex flex-wrap gap-2 mb-3">
+                                <span class="bg-primary text-white text-[10px] font-bold uppercase px-3 py-1 w-fit">Metal Siding</span>
+                                <span class="bg-gray-800 text-white text-[10px] font-bold uppercase px-3 py-1 w-fit border border-gray-700 translatable" data-en="Commercial" data-es="Comercial">Commercial</span>
+                            </div>
+                            <h3 class="text-2xl font-display font-bold uppercase tracking-tight text-white translatable" data-en="Metal Experts Group Facade" data-es="Fachada Metal Experts Group">Metal Experts Group Facade</h3>
+                            <span class="text-xs text-gray-400 font-bold uppercase tracking-widest mt-1 translatable" data-en="12 Photos • Miami, FL" data-es="12 Fotos • Miami, FL">12 Photos • Miami, FL</span>
+                        </div>
                     </div>
-                </div>
-                <!-- Gallery 2 -->
-                <div class="group relative aspect-[4/3] bg-dark-900 border border-gray-800 overflow-hidden rounded-sm">
-                    <img src="images/project_soffit_1.jpg" alt="Aluminum Soffit Project" class="object-cover w-full h-full opacity-70 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700">
-                    <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 to-transparent flex flex-col justify-end p-6 pointer-events-none transition-opacity duration-300 group-hover:opacity-100 opacity-90">
-                        <span class="bg-gray-800 text-white text-[10px] font-bold uppercase px-3 py-1 mb-2 w-fit border border-gray-700">Aluminum Soffit</span>
+                </a>
+                <!-- Featured: Modern Exterior Cladding -->
+                <a href="/projects/modern-exterior-cladding" class="group block bg-dark-900 border border-gray-800 hover:border-primary/60 transition-colors duration-300 rounded-sm overflow-hidden">
+                    <div class="relative overflow-hidden aspect-[4/3]">
+                        <img src="images/projects/modern-exterior-cladding/01-thumb.webp" alt="Modern building with brick-look metal cladding and wood-look aluminum soffit in South Florida" loading="lazy" class="object-cover w-full h-full opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 to-transparent flex flex-col justify-end p-6">
+                            <div class="flex flex-wrap gap-2 mb-3">
+                                <span class="bg-primary text-white text-[10px] font-bold uppercase px-3 py-1 w-fit">Metal Siding</span>
+                                <span class="bg-gray-800 text-white text-[10px] font-bold uppercase px-3 py-1 w-fit border border-gray-700">Aluminum Soffit</span>
+                            </div>
+                            <h3 class="text-2xl font-display font-bold uppercase tracking-tight text-white translatable" data-en="Modern Exterior Cladding" data-es="Revestimiento Exterior Moderno">Modern Exterior Cladding</h3>
+                            <span class="text-xs text-gray-400 font-bold uppercase tracking-widest mt-1 translatable" data-en="9 Photos • South Florida" data-es="9 Fotos • Sur de Florida">9 Photos • South Florida</span>
+                        </div>
                     </div>
-                </div>
-                <!-- Gallery 3 -->
-                <div class="group relative aspect-[4/3] bg-dark-900 border border-gray-800 overflow-hidden rounded-sm">
-                    <img src="images/project_siding_new_3.jpg" alt="Metal Siding Project" class="object-cover w-full h-full opacity-70 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700">
-                    <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 to-transparent flex flex-col justify-end p-6 pointer-events-none transition-opacity duration-300 group-hover:opacity-100 opacity-90">
-                        <span class="bg-primary text-white text-[10px] font-bold uppercase px-3 py-1 mb-2 w-fit">Metal Siding</span>
-                    </div>
-                </div>
-                <!-- Gallery 4 -->
-                <div class="group relative aspect-[4/3] bg-dark-900 border border-gray-800 overflow-hidden rounded-sm">
-                    <img src="images/project_soffit_2.jpg" alt="Aluminum Soffit Project" class="object-cover w-full h-full opacity-70 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700">
-                    <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 to-transparent flex flex-col justify-end p-6 pointer-events-none transition-opacity duration-300 group-hover:opacity-100 opacity-90">
-                        <span class="bg-gray-800 text-white text-[10px] font-bold uppercase px-3 py-1 mb-2 w-fit border border-gray-700">Aluminum Soffit</span>
-                    </div>
-                </div>
-                <!-- Gallery 5 -->
-                <div class="group relative aspect-[4/3] bg-dark-900 border border-gray-800 overflow-hidden rounded-sm">
-                    <img src="images/project_siding_new_1.jpg" alt="Metal Siding Project" class="object-cover w-full h-full opacity-70 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700">
-                    <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 to-transparent flex flex-col justify-end p-6 pointer-events-none transition-opacity duration-300 group-hover:opacity-100 opacity-90">
-                        <span class="bg-primary text-white text-[10px] font-bold uppercase px-3 py-1 mb-2 w-fit">Metal Siding</span>
-                    </div>
-                </div>
-                <!-- Gallery 6 -->
-                <div class="group relative aspect-[4/3] bg-dark-900 border border-gray-800 overflow-hidden rounded-sm">
-                    <img src="images/project_soffit_3.jpg" alt="Aluminum Soffit Project" class="object-cover w-full h-full opacity-70 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700">
-                    <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 to-transparent flex flex-col justify-end p-6 pointer-events-none transition-opacity duration-300 group-hover:opacity-100 opacity-90">
-                        <span class="bg-gray-800 text-white text-[10px] font-bold uppercase px-3 py-1 mb-2 w-fit border border-gray-700">Aluminum Soffit</span>
-                    </div>
-                </div>
+                </a>
             </div>
         </div>
     </section>
