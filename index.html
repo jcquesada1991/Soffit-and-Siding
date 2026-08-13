@@ -202,8 +202,7 @@
                         <div>
                             <input type="text" name="full_name" placeholder="Full Name *" required class="form-input text-sm dynamic-placeholder" data-placeholder-en="Full Name *" data-placeholder-es="Nombre Completo *">
                         </div>
-                        <div class="grid grid-cols-2 gap-4">
-                            <input type="tel" name="phone" placeholder="Phone *" required class="form-input text-sm dynamic-placeholder" data-placeholder-en="Phone *" data-placeholder-es="Teléfono *">
+                        <div>
                             <input type="email" name="email" placeholder="Email *" required class="form-input text-sm dynamic-placeholder" data-placeholder-en="Email *" data-placeholder-es="Correo *">
                         </div>
                         <div>
@@ -483,6 +482,8 @@
                             <h4 class="text-primary font-bold uppercase tracking-widest text-xs mb-2 translatable" data-en="Manufacturing Headquarters" data-es="Fabrica Principal">Manufacturing Headquarters</h4>
                             <p class="text-white font-display text-xl mb-1">17587 Homestead Ave.</p>
                             <p class="text-gray-400 border-l-2 border-primary pl-3 mt-2">Miami, FL 33157</p>
+                            <p class="text-gray-400 mt-3"><a href="tel:+17867189593" class="hover:text-white transition-colors">+1 (786) 718-9593</a></p>
+                            <p class="text-gray-400 mt-1"><a href="mailto:aperez@roofingex.com" class="hover:text-white transition-colors">aperez@roofingex.com</a></p>
                         </div>
                         
                         <div class="h-px bg-gray-800 w-full"></div>
@@ -533,7 +534,9 @@
     </section>
 
     <!-- Footer -->
-    <footer class="bg-dark-950 py-8 border-t border-gray-900 text-center">
+    <footer class="bg-dark-950 py-8 border-t border-gray-900 text-center px-4">
+        <p class="text-sm text-gray-400 mb-3">Soffit and Siding Experts Inc. · 17587 Homestead Ave, Miami, FL 33157 · <a href="tel:+17867189593" class="hover:text-white transition-colors">+1 (786) 718-9593</a> · <a href="mailto:aperez@roofingex.com" class="hover:text-white transition-colors">aperez@roofingex.com</a></p>
+        <p class="text-xs text-gray-500 mb-3"><a href="/privacy-policy" class="hover:text-primary transition-colors translatable" data-en="Privacy Policy" data-es="Política de Privacidad">Privacy Policy</a> <span class="mx-1">·</span> <a href="/terms-of-service" class="hover:text-primary transition-colors translatable" data-en="Terms of Service" data-es="Términos del Servicio">Terms of Service</a></p>
         <p class="text-xs text-gray-500 font-bold uppercase tracking-widest translatable" data-en="© 2026 Soffit & Siding Experts. All rights reserved." data-es="© 2026 Soffit & Siding Experts. Reservados todos los derechos.">© 2026 Soffit & Siding Experts. All rights reserved.</p>
     </footer>
 
@@ -628,5 +631,7 @@
             });
         });
     </script>
+    <!-- LeadConnector Chat Widget (A2P SMS opt-in) -->
+    <script src="https://widgets.leadconnectorhq.com/loader.js" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="6a7dc83476391d6d50ac9b41" data-source="WEB_USER"></script>
 </body>
 </html>
