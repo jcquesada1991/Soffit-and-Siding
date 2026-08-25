@@ -206,6 +206,9 @@
                             <input type="email" name="email" placeholder="Email *" required class="form-input text-sm dynamic-placeholder" data-placeholder-en="Email *" data-placeholder-es="Correo *">
                         </div>
                         <div>
+                            <input type="tel" name="phone" placeholder="Phone *" required class="form-input text-sm dynamic-placeholder" data-placeholder-en="Phone *" data-placeholder-es="Teléfono *">
+                        </div>
+                        <div>
                             <select name="inquiry_type" required class="form-input text-sm appearance-none cursor-pointer">
                                 <option value="" disabled selected class="translatable-opt" data-en="I am a... *" data-es="Soy un... *">I am a... *</option>
                                 <option value="Distributor/Dealer" class="translatable-opt" data-en="Distributor / Dealer / Supply" data-es="Distribuidor / Suplidor">Distributor / Dealer / Supply</option>
@@ -609,12 +612,29 @@
                 const data = Object.fromEntries(formData.entries());
                 data.source = 'Landing Page';
 
+                // Receptor principal: n8n (sse-formulario-web). Guarda el envio crudo en Supabase,
+                // traduce los desplegables al espanol que esperan los campos de GHL, crea/actualiza
+                // el contacto con su cualificacion y lo asigna. El webhook viejo de GHL queda como
+                // red de seguridad: si n8n no responde, el lead NO se pierde.
+                const ENDPOINT_N8N = 'https://automation.solverius.cloud/webhook/sse-formulario-web';
+                const ENDPOINT_RESPALDO = 'https://services.leadconnectorhq.com/hooks/PnUsStFdhbze9mWIBfhg/webhook-trigger/Ty8Wkot9sRfwaclmNRdW';
+
                 try {
-                    const response = await fetch('https://services.leadconnectorhq.com/hooks/PnUsStFdhbze9mWIBfhg/webhook-trigger/Ty8Wkot9sRfwaclmNRdW', {
-                        method: 'POST',
-                        headers: {'Content-Type': 'application/json'},
-                        body: JSON.stringify(data)
-                    });
+                    let response;
+                    try {
+                        response = await fetch(ENDPOINT_N8N, {
+                            method: 'POST',
+                            headers: {'Content-Type': 'application/json'},
+                            body: JSON.stringify(data)
+                        });
+                        if (!response.ok) throw new Error('n8n respondio ' + response.status);
+                    } catch (errN8n) {
+                        response = await fetch(ENDPOINT_RESPALDO, {
+                            method: 'POST',
+                            headers: {'Content-Type': 'application/json'},
+                            body: JSON.stringify(data)
+                        });
+                    }
                     
                     if(response.ok) {
                         window.location.href = 'thanks-page';
