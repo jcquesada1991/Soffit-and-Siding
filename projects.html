@@ -133,10 +133,10 @@
     <!-- Projects Grid -->
     <section class="pb-24 bg-dark-950">
         <div class="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid md:grid-cols-2 gap-8">
+            <div class="flex flex-wrap gap-3 mb-10" aria-label="Filter projects by product"><button type="button" class="project-filter is-active" data-filter="all" aria-pressed="true">All Projects</button><button type="button" class="project-filter" data-filter="soffit" aria-pressed="false">Soffit</button><button type="button" class="project-filter" data-filter="siding" aria-pressed="false">Metal Siding</button><button type="button" class="project-filter" data-filter="fascia" aria-pressed="false">Metal Fascia</button></div><p id="projectFilterEmpty" class="text-gray-400 mb-8" hidden>No projects in this category yet.</p><div class="grid md:grid-cols-2 gap-8">
 
                 <!-- Project: Metal Experts Group Facade -->
-                <a href="/projects/metal-experts-group-facade" class="group block bg-dark-900 border border-gray-800 hover:border-primary/60 transition-colors duration-300">
+                <a data-project-card data-products="siding" href="/projects/metal-experts-group-facade" class="group block bg-dark-900 border border-gray-800 hover:border-primary/60 transition-colors duration-300">
                     <div class="relative overflow-hidden aspect-[4/3]">
                         <img src="/images/projects/metal-experts-group-facade/01-thumb.webp" alt="Metal Experts Group facade clad with wood-look and brick-look metal wall panels in Miami" loading="lazy" class="object-cover w-full h-full opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700">
                         <div class="absolute inset-0 bg-gradient-to-t from-dark-950/80 to-transparent"></div>
@@ -156,7 +156,7 @@
                 </a>
 
                 <!-- Project: Modern Exterior Cladding -->
-                <a href="/projects/modern-exterior-cladding" class="group block bg-dark-900 border border-gray-800 hover:border-primary/60 transition-colors duration-300">
+                <a data-project-card data-products="siding soffit fascia" href="/projects/modern-exterior-cladding" class="group block bg-dark-900 border border-gray-800 hover:border-primary/60 transition-colors duration-300">
                     <div class="relative overflow-hidden aspect-[4/3]">
                         <img src="/images/projects/modern-exterior-cladding/01-thumb.webp" alt="Modern building with brick-look metal cladding and wood-look aluminum soffit in South Florida" loading="lazy" class="object-cover w-full h-full opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700">
                         <div class="absolute inset-0 bg-gradient-to-t from-dark-950/80 to-transparent"></div>
@@ -176,7 +176,7 @@
                 </a>
 
                 <!-- Project: Wood-Look Cladding & Soffit Residence -->
-                <a href="/projects/wood-look-cladding-soffit-residence" class="group block bg-dark-900 border border-gray-800 hover:border-primary/60 transition-colors duration-300">
+                <a data-project-card data-products="siding soffit" href="/projects/wood-look-cladding-soffit-residence" class="group block bg-dark-900 border border-gray-800 hover:border-primary/60 transition-colors duration-300">
                     <div class="relative overflow-hidden aspect-[4/3]">
                         <img src="/images/projects/wood-look-cladding-soffit-residence/01-thumb.webp" alt="South Florida residence with wood-look metal cladding and aluminum soffit" width="960" height="720" loading="lazy" class="object-cover w-full h-full opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700">
                         <div class="absolute inset-0 bg-gradient-to-t from-dark-950/80 to-transparent"></div>
@@ -190,7 +190,7 @@
                 </a>
 
                 <!-- Project: Commercial Metal Panel Hangar -->
-                <a href="/projects/commercial-metal-panel-hangar" class="group block bg-dark-900 border border-gray-800 hover:border-primary/60 transition-colors duration-300">
+                <a data-project-card data-products="siding" href="/projects/commercial-metal-panel-hangar" class="group block bg-dark-900 border border-gray-800 hover:border-primary/60 transition-colors duration-300">
                     <div class="relative overflow-hidden aspect-[4/3]">
                         <img src="/images/projects/commercial-metal-panel-hangar/01-thumb.webp" alt="Commercial hangar enclosed with interior metal wall panels" width="960" height="720" loading="lazy" class="object-cover w-full h-full opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700">
                         <div class="absolute inset-0 bg-gradient-to-t from-dark-950/80 to-transparent"></div>
@@ -204,7 +204,7 @@
                 </a>
 
                 <!-- Project: Mobile Home Metal Siding -->
-                <a href="/projects/mobile-home-metal-siding" class="group block bg-dark-900 border border-gray-800 hover:border-primary/60 transition-colors duration-300">
+                <a data-project-card data-products="siding" href="/projects/mobile-home-metal-siding" class="group block bg-dark-900 border border-gray-800 hover:border-primary/60 transition-colors duration-300">
                     <div class="relative overflow-hidden aspect-[4/3]">
                         <img src="/images/projects/mobile-home-metal-siding/01-thumb.webp" alt="Mobile home transformed with dark horizontal metal siding" width="960" height="720" loading="lazy" class="object-cover w-full h-full opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700">
                         <div class="absolute inset-0 bg-gradient-to-t from-dark-950/80 to-transparent"></div>
@@ -217,6 +217,11 @@
                     </div>
                 </a>
 
+                <a data-project-card data-products="soffit fascia" href="/projects/white-residential-soffit" class="group block bg-dark-900 border border-gray-800"><img src="/images/projects/white-residential-soffit/01-thumb.webp" alt="White residential aluminum soffit" class="w-full aspect-[4/3] object-cover"><div class="p-6"><h2 class="text-2xl font-display font-bold uppercase text-white">White Residential Soffit</h2><p class="text-sm text-gray-400 mt-2">Aluminum soffit with matching metal fascia.</p><span class="text-xs text-primary font-bold uppercase">Soffit · Metal Fascia</span></div></a>
+                <a data-project-card data-products="soffit fascia" href="/projects/black-soffit-metal-fascia" class="group block bg-dark-900 border border-gray-800"><img src="/images/projects/black-soffit-metal-fascia/01-thumb.webp" alt="Black soffit and metal fascia" class="w-full aspect-[4/3] object-cover"><div class="p-6"><h2 class="text-2xl font-display font-bold uppercase text-white">Black Soffit &amp; Metal Fascia</h2><p class="text-sm text-gray-400 mt-2">Vented soffit and clean fascia roofline.</p><span class="text-xs text-primary font-bold uppercase">Soffit · Metal Fascia</span></div></a>
+                <a data-project-card data-products="soffit" href="/projects/modern-soffit-ceiling" class="group block bg-dark-900 border border-gray-800"><img src="/images/projects/modern-soffit-ceiling/01-thumb.webp" alt="Modern dark soffit ceiling" class="w-full aspect-[4/3] object-cover"><div class="p-6"><h2 class="text-2xl font-display font-bold uppercase text-white">Modern Soffit Ceiling</h2><p class="text-sm text-gray-400 mt-2">Dark panels with recessed lighting.</p><span class="text-xs text-primary font-bold uppercase">Soffit</span></div></a>
+                <a data-project-card data-products="soffit" href="/projects/commercial-interior-metal-panels" class="group block bg-dark-900 border border-gray-800"><img src="/images/projects/commercial-interior-metal-panels/01-thumb.webp" alt="Commercial interior metal panels" class="w-full aspect-[4/3] object-cover"><div class="p-6"><h2 class="text-2xl font-display font-bold uppercase text-white">Commercial Interior Metal Panels</h2><p class="text-sm text-gray-400 mt-2">Finished metal ceiling and panel work.</p><span class="text-xs text-primary font-bold uppercase">Soffit</span></div></a>
+                <a data-project-card data-products="soffit fascia" href="/projects/covered-patio-soffit-fascia" class="group block bg-dark-900 border border-gray-800"><img src="/images/projects/covered-patio-soffit-fascia/03-thumb.webp" alt="Covered patio soffit and fascia" class="w-full aspect-[4/3] object-cover"><div class="p-6"><h2 class="text-2xl font-display font-bold uppercase text-white">Covered Patio Soffit &amp; Fascia</h2><p class="text-sm text-gray-400 mt-2">Dark metal finish for an outdoor covered area.</p><span class="text-xs text-primary font-bold uppercase">Soffit · Metal Fascia</span></div></a>
             </div>
 
             <div class="mt-12 border border-gray-800 bg-dark-900 p-8 text-center">
@@ -278,5 +283,6 @@
     </script>
     <!-- LeadConnector Chat Widget (A2P SMS opt-in) -->
     <script src="https://widgets.leadconnectorhq.com/loader.js" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="6a7dc83476391d6d50ac9b41" data-source="WEB_USER"></script>
+<script>document.querySelectorAll('.project-filter').forEach(b=>b.addEventListener('click',()=>{const f=b.dataset.filter;let n=0;document.querySelectorAll('.project-filter').forEach(x=>{const a=x===b;x.classList.toggle('is-active',a);x.setAttribute('aria-pressed',a)});document.querySelectorAll('[data-project-card]').forEach(c=>{const show=f==='all'||c.dataset.products.split(' ').includes(f);c.hidden=!show;if(show)n++});document.getElementById('projectFilterEmpty').hidden=n!==0}))</script>
 </body>
 </html>
