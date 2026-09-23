@@ -62,6 +62,7 @@
         .logo-img { mix-blend-mode: screen; }
         .project-filter { border:1px solid #374151; color:#d1d5db; padding:.65rem 1rem; font-size:.72rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; transition:.2s; }
         .project-filter:hover,.project-filter.is-active { border-color:#C8202B; background:#C8202B; color:#fff; }
+        [data-project-card][hidden] { display: none !important; }
     </style>
 </head>
 <body class="antialiased selection:bg-primary selection:text-black relative">
@@ -285,6 +286,28 @@
     </script>
     <!-- LeadConnector Chat Widget (A2P SMS opt-in) -->
     <script src="https://widgets.leadconnectorhq.com/loader.js" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="6a7dc83476391d6d50ac9b41" data-source="WEB_USER"></script>
-<script>document.querySelectorAll('.project-filter').forEach(b=>b.addEventListener('click',()=>{const f=b.dataset.filter;let n=0;document.querySelectorAll('.project-filter').forEach(x=>{const a=x===b;x.classList.toggle('is-active',a);x.setAttribute('aria-pressed',a)});document.querySelectorAll('[data-project-card]').forEach(c=>{const show=f==='all'||c.dataset.products.split(' ').includes(f);c.hidden=!show;if(show)n++});document.getElementById('projectFilterEmpty').hidden=n!==0}))</script>
+<script>
+    const filterButtons = document.querySelectorAll('.project-filter');
+    const projectCards = Array.from(document.querySelectorAll('[data-project-card]'));
+    const projectGrid = projectCards[0]?.parentElement;
+    const emptyState = document.getElementById('projectFilterEmpty');
+
+    filterButtons.forEach((button) => {
+        button.addEventListener('click', () => {
+            const filter = button.dataset.filter;
+            const matching = projectCards.filter((card) => filter === 'all' || card.dataset.products.split(' ').includes(filter));
+            const nonMatching = projectCards.filter((card) => !matching.includes(card));
+
+            [...matching, ...nonMatching].forEach((card) => projectGrid.appendChild(card));
+            projectCards.forEach((card) => { card.hidden = !matching.includes(card); });
+            filterButtons.forEach((item) => {
+                const active = item === button;
+                item.classList.toggle('is-active', active);
+                item.setAttribute('aria-pressed', String(active));
+            });
+            emptyState.hidden = matching.length !== 0;
+        });
+    });
+</script>
 </body>
 </html>
